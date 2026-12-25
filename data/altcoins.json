@@ -1,62 +1,62 @@
 {
   "source": "whattomine.com (coins.json et asic.json)",
-  "maj": 1798220685165,
+  "maj": 1798239240964,
   "coins": {
     "RVN": {
       "nom": "Ravencoin",
       "algo": "KawPow",
-      "blockTime": 59,
+      "blockTime": 60,
       "reward": 1250,
-      "nethash": 396294649836,
-      "btc": 1.1931767307443763e-8
+      "nethash": 361892044043,
+      "btc": 1.180097801359183e-8
     },
     "ETC": {
       "nom": "Ethereum Classic",
       "algo": "Etchash",
-      "blockTime": 13.7068,
+      "blockTime": 13.4434,
       "reward": 1.589248,
-      "nethash": 142913203170549,
-      "btc": 0.00010068881685575365
+      "nethash": 153925973775429,
+      "btc": 0.00009971524863273506
     },
     "ERG": {
       "nom": "Ergo",
       "algo": "Autolykos",
-      "blockTime": 125,
-      "reward": 3.424742166,
-      "nethash": 362790787219,
-      "btc": 0.0000030852430575953904
+      "blockTime": 126,
+      "reward": 3.0046,
+      "nethash": 358499013453,
+      "btc": 0.0000030359616890548764
     },
     "LTC": {
       "nom": "Litecoin",
       "algo": "Scrypt",
-      "blockTime": 151,
+      "blockTime": 165,
       "reward": 6.25,
-      "nethash": 2178979025066662,
-      "btc": 0.000854671074195335
+      "nethash": 1994095956273127,
+      "btc": 0.0008495472160311629
     },
     "DOGE": {
       "nom": "Dogecoin",
       "algo": "Scrypt",
       "blockTime": 63,
       "reward": 10000,
-      "nethash": 2346823426275565,
-      "btc": 0.0000010088319387278427
+      "nethash": 1320340567709818,
+      "btc": 0.0000010067666606429332
     },
     "XMR": {
       "nom": "Monero",
       "algo": "RandomX",
-      "blockTime": 120,
-      "reward": 0.60139874,
-      "nethash": 6374361883,
-      "btc": 0.00795275587360997
+      "blockTime": 117,
+      "reward": 0.6286746,
+      "nethash": 6887718698,
+      "btc": 0.008267775033632511
     },
     "KAS": {
       "nom": "Kaspa",
       "algo": "kHeavyHash",
-      "blockTime": 0.0997,
+      "blockTime": 0.0999,
       "reward": 1.8354048,
-      "nethash": 263742404213137500,
-      "btc": 4.932742511651198e-7
+      "nethash": 271639260574648450,
+      "btc": 4.899303254824007e-7
     }
   }
 }
